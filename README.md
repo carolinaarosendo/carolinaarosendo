@@ -2,7 +2,7 @@
 
 🎯 Em transição de **People Analytics / RH** para **Tecnologia e Dados** — unindo experiência prática com dados de pessoas ao desenvolvimento de software.
 
-- 💼 Atualmente Assistente Administrativa em People Analytics e Remuneração, com experiência em dashboards (Looker Studio), KPIs de RH e automações em planilhas
+- 💼 Atualmente Estágiaria em People Analytics, com experiência em dashboards (Looker Studio), KPIs de RH e automações em planilhas
 - 🎓 Cursando Tecnologia em Análise e Desenvolvimento de Sistemas (IESB)
 - 💻 Desenvolvimento full-stack: Node.js/Express no backend, React/React Native no frontend, seguindo arquitetura MVC
 - 📍 Brasília, DF
