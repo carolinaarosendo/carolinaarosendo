@@ -11,7 +11,7 @@
 
 - **[Studify](https://github.com/carolinaarosendo/studify)** — app mobile de organização de estudos (matérias, tarefas, provas, lembretes) em React Native/Expo com Firebase, desenvolvido em grupo com Git Flow
 - **[Mini Kanban — Desafio Fullstack](https://github.com/carolinaarosendo/desafio-fullstack)** — Kanban de tarefas em React + Go, com drag and drop, API REST e fluxo de Git
-- **[Fila de Atendimento](https://github.com/carolinaarosendo/Fila-de-Atendimento)** — API REST em Node.js/Express para gerenciamento de fila de atendimento clínico, com SQLite, Docker e testes automatizados
+- **[Fila de Atendimento](https://github.com/carolinaarosendo/Fila-de-Atendimento)** — API REST em Node.js/Express para gerenciamento de fila de atendimento clínico, com SQLite, Docker e testes automatizados ([front-end](https://github.com/GuilFranca/SistemaTriagemFront-IESB) em repositório separado)
 
 ## 🛠️ Tecnologias
 
